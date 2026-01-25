@@ -1,5 +1,6 @@
 
 const apikey = "4067bb3455aa1db03b51cb6892286491";
+const url = "api.openweathermap.org/data/2.5/forecast?";
 
     const input = document.querySelector(".inpt");
     const searchBtn = document.querySelector(".srch");
@@ -19,9 +20,7 @@ const apikey = "4067bb3455aa1db03b51cb6892286491";
 
     async function getWeather(city) {
       try {
-        const res = await fetch(
-          `https://api.openweathermap.org/data/2.5/forecast?q=${city}&units=metric&appid=${apikey}`
-        );
+        const res = await fetch(`https://${url}q=${city}&units=metric&appid=${apikey}`);
         const data = await res.json();
 
         if (data.cod !== "200") {
