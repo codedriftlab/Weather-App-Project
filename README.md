@@ -3,4 +3,4 @@ This Weather App is a front-end web application developed using HTML, Tailwind C
 
 It is very basic weather API based app where you can see current weather and next 5 days weather forecast, here only use basic HTML code, and tailwind css, javascript
 
-But further I will improve when I will learn new things.
+But further I will improve when I will learn new things here we are adding some basic features and basic UI but further we will improve.
